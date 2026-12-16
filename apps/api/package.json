@@ -1,0 +1,1 @@
+{"name":"@playnex/api","version":"0.1.0","private":true,"scripts":{"dev":"echo 'NestJS API scaffold: implementation pending' && node -e \"setInterval(()=>{},100000)\"","build":"echo 'API scaffold only'","typecheck":"echo 'API scaffold only'"},"dependencies":{} }
